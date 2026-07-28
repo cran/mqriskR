@@ -54,7 +54,7 @@ nabarx_udd(x, n, i, model, ...)
 Numeric vector.
 }
 \description{
-UDD-based approximations for Chapter 8 annuity functions.
+UDD-based approximations for annual, fractional-payment, and continuous annuity functions.
 
 Computes
 \deqn{\ddot{a}_x^{(m)} \approx \alpha(m)\ddot{a}_x - \beta(m).}
@@ -91,8 +91,7 @@ Computes
 
 Uses the identity
 \deqn{\bar{a}_{x:\overline{n}|} \approx \frac{1-\bar{A}_{x:\overline{n}|}}{\delta}}
-together with the package's existing Chapter 7 UDD insurance approximation
-for \eqn{\bar{A}_{x:\overline{n}|}}.
+together with the package's existing Abarxn_udd() approximation.
 
 Computes
 \deqn{{}_{n\mid}\bar{a}_x \approx {}_nE_x \, \bar{a}_{x+n}.}
@@ -116,6 +115,7 @@ The exported functions documented on this page are:
   \item \code{nabarx_udd()}
 }
 
-Note that this function relies on the already-existing \code{Abarxn_udd()}
-implementation in the package, so extra survival-model arguments are not used.
+The abarxn_udd() calculation uses the existing Abarxn_udd() insurance
+approximation. Consequently, additional survival-model arguments are not used
+in that calculation.
 }

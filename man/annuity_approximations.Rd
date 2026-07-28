@@ -2,9 +2,9 @@
 % Please edit documentation in R/annuity_approximations.R
 \name{annuity_approximations}
 \alias{annuity_approximations}
-\title{Annuity approximations (Chapter 8)}
+\title{Annuity approximations}
 \description{
-Chapter 8 approximation formulas for m-thly and continuous life annuities.
+Approximation formulas for m-thly and continuous life annuities.
 }
 \details{
 This file implements:
@@ -15,3 +15,4 @@ This file implements:
   \item Woolhouse 3-term approximations.
 }
 }
+\keyword{internal}
