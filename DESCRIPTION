@@ -1,7 +1,7 @@
 Package: mqriskR
 Type: Package
 Title: Actuarial Risk Modeling and Life Contingencies
-Version: 0.1.1
+Version: 0.1.2
 Authors@R: c(
     person(
       "Nii", "Okine",
@@ -24,8 +24,8 @@ Imports: stats, utils
 VignetteBuilder: knitr
 Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-07-27 22:56:17 UTC; okinean
+Packaged: 2026-12-01 21:58:10 UTC; okinean
 Author: Nii Okine [aut, cre]
 Maintainer: Nii Okine <okinean@appstate.edu>
 Repository: CRAN
-Date/Publication: 2026-07-28 00:10:01 UTC
+Date/Publication: 2026-12-01 22:20:02 UTC
